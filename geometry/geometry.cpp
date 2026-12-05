@@ -2,8 +2,33 @@ template <class T>
 struct Point {
     T x, y;
     
-    Point() {}
+    Point() : x(0), y(0) {}
     Point(T _x, T _y) : x(_x), y(_y) {}
+
+    Point& operator+=(const Point& rhs) {
+        x += rhs.x, y += rhs.y;
+        return *this;
+    }
+    Point& operator-=(const Point& rhs) {
+        x -= rhs.x, y -= rhs.y;
+        return *this;
+    }
+
+    friend Point operator+(const Point& lhs, const Point& rhs) {
+        return Point(lhs) += rhs;
+    }
+    friend Point operator-(const Point& lhs, const Point& rhs) {
+        return Point(lhs) -= rhs;
+    }
+    friend bool operator==(const Point& lhs, const Point& rhs) {
+        return lhs.x == rhs.x && lhs.y == rhs.y;
+    }
+    friend bool operator!=(const Point& lhs, const Point& rhs) {
+        return lhs.x != rhs.x || lhs.y != rhs.y;
+    }
+    friend bool operator<(const Point& lhs, const Point& rhs) {
+        return (lhs.x != rhs.x ? lhs.x < rhs.x : lhs.y < rhs.y);
+    }
 };
 
 template <class T>
