@@ -1,3 +1,4 @@
+// https://github.com/tatsumr/kyopro/blob/main/geometry/geometry.cpp
 template <class T>
 struct Point {
     T x, y;
