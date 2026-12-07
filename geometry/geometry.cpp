@@ -16,6 +16,7 @@ struct Point {
     friend bool operator==(const Point& lhs, const Point& rhs) { return lhs.x == rhs.x && lhs.y == rhs.y; }
     friend bool operator!=(const Point& lhs, const Point& rhs) { return lhs.x != rhs.x || lhs.y != rhs.y; }
     friend bool operator<(const Point& lhs, const Point& rhs) { return (lhs.x != rhs.x ? lhs.x < rhs.x : lhs.y < rhs.y); }
+    friend ostream& operator<<(ostream& os, const Point& p) { return os << p.x << " " << p.y; }
 };
 
 template <class T>
