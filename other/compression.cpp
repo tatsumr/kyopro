@@ -1,3 +1,4 @@
+// https://github.com/tatsumr/kyopro/blob/main/other/compression.cpp
 template <class T>
 struct Compression {
     vector<T> a;
