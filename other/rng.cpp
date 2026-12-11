@@ -1,3 +1,4 @@
+// https://github.com/tatsumr/kyopro/blob/main/other/rng.cpp
 struct RandomNumberGenerator {
     random_device seed_gen;
     mt19937_64 engine;
