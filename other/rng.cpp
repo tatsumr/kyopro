@@ -12,7 +12,7 @@ struct RandomNumberGenerator {
         return dist(engine);
     }
 
-    // [0.0, 1,0)
+    // [0.0, 1.0)
     long double operator()() {
         uniform_real_distribution<long double> dist;
         return dist(engine);
