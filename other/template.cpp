@@ -1,4 +1,5 @@
 // library: https://github.com/tatsumr/kyopro
+// https://github.com/tatsumr/kyopro/blob/main/other/template.cpp
 #include <bits/stdc++.h>
 using namespace std;
 
